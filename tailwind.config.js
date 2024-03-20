@@ -12,6 +12,18 @@ module.exports = {
         "gradient-conic":
           "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
       },
+      colors: {
+        "paragraph": "#2A0028",
+        "primary90": "#9C2097",
+        "primary30": "#E995E6",
+        "primary40": "#E580E1",
+        "primary50": "#E16BDC",
+        "gray80": "#565C6B",
+        "nuetral10": "#FAEBFA",
+        "nuetral0": "#FDF7FD",
+        "header": "#5D005A",
+        "mastBlue80": "#233E4C"
+      }
     },
   },
   plugins: [],

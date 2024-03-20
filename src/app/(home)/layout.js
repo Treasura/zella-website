@@ -1,0 +1,50 @@
+import { Inter, Roboto } from "next/font/google";
+import localFont from "next/font/local";
+import "../globals.css";
+import Navbar from "@/components/navbar/Navbar";
+import Footer from "@/components/footer/Footer";
+
+const inter = Inter({ subsets: ["latin"] });
+
+// Font files can be colocated inside of `pages`
+const graphik = localFont({
+  src: [
+    {
+      path: "./GraphikRegular.otf",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "./GraphikMedium.otf",
+      weight: "500",
+      style: "normal",
+    },
+    {
+      path: "./GraphikSemibold.otf",
+      weight: "600",
+      style: "normal",
+    },
+    {
+      path: "./GraphikBold.otf",
+      weight: "700",
+      style: "normal",
+    },
+  ],
+});
+
+export const metadata = {
+  title: "Zella Africa",
+  description: "Zella Africa",
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body className={graphik.className}>
+        <Navbar />
+        {children}
+        <Footer />
+      </body>
+    </html>
+  );
+}

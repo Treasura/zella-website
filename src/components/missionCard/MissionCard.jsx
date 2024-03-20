@@ -1,0 +1,16 @@
+import React from "react";
+
+const MissionCard = ({ number, title, description }) => {
+  return (
+    <div className={`rounded-[16px] py-8 px-[30px] bg-[#140014] flex flex-col gap-10 `}>
+      <h5 className=" text-primary40 text-[48px] leading-[48px] font-normal ">{number}</h5>
+      <div className=" flex flex-col gap-[11px]">
+      <h6 className=" text-nuetral0 text-[30px] leading-[38px] font-normal ">{title}</h6>
+      <p className=" text-nuetral10 text-[18px] leading-[28px] font-normal ">{description}</p>
+      </div>
+
+    </div>
+  );
+};
+
+export default MissionCard;
