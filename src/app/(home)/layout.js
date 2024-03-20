@@ -35,11 +35,15 @@ const graphik = localFont({
 export const metadata = {
   title: "Zella Africa",
   description: "Zella Africa",
+  icon: ''
+  
+  
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      
       <body className={graphik.className}>
         <Navbar />
         {children}
