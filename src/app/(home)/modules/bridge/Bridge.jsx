@@ -1,4 +1,4 @@
-import { CoinsHandIcon } from "@/assets";
+import { CoinsHandIcon, FaceIcon, LockIcon, ZapIcon } from "@/assets";
 import BridgeCards from "@/components/bridgeCards/BridgeCards";
 import React from "react";
 
@@ -31,7 +31,7 @@ const Bridge = () => {
         <BridgeCards
   
   
-          icon={<CoinsHandIcon />}
+          icon={<ZapIcon />}
           title={"Fast Transactions:"}
           description={
             "Receive funds directly into your bank account within minutes."
@@ -41,7 +41,7 @@ const Bridge = () => {
         <BridgeCards
     
   
-          icon={<CoinsHandIcon />}
+          icon={<LockIcon />}
           title={"Secure Platform:"}
           description={
             "Easily sell your Bitcoin, Ethereum, or any other 10+ supported cryptocurrency."
@@ -50,7 +50,7 @@ const Bridge = () => {
         <BridgeCards
             type={1}
    
-          icon={<CoinsHandIcon />}
+          icon={<FaceIcon/>}
           title={"User-Friendly Interface:"}
           description={
             "Zella’s intuitive design makes it simple for anyone to sell crypto."
