@@ -5,16 +5,16 @@ import React from "react";
 const Faq = () => {
   return (
     <section id="faq" className=" bg-nuetral0 py-[116px]">
-      <div className=" container mx-auto flex flex-col gap-[56px]">
+      <div className=" container mx-auto flex flex-col gap-[48px]">
         <div className=" flex flex-col gap-4">
-          <h6 className=" text-paragraph font-semibold text-[48px] leading-[60px]">
+          <h6 className=" text-paragraph font-semibold text-[36px] sm:text-[48px] leading-[44px] sm:leading-[60px]">
             Frequestly asked questions
           </h6>
-          <p className=" text-gray80 font-normal text-[24px] leading-[32px]">
+          <p className=" text-gray80 font-normal text-base sm:text-[24px] leading-6 sm:leading-[32px]">
             We’ve curated some answers for you.
           </p>
         </div>
-        <div className=" grid grid-cols-2 gap-8">
+        <div className=" grid gap-8  grid-cols-1 lg:grid-cols-2 ">
           <FaqCard
             question={"What cryptocurrencies do you support?"}
             answer={

@@ -6,16 +6,16 @@ const HowItWorks = () => {
     <section id="howItWOrks" className=" container mx-auto pb-[169px] flex flex-col gap-[56px]">
       <div className=" flex justify-center">
         <div className="flex flex-col gap-4 items-center ">
-          <p className=" text-center text-paragraph text-[48px] font-semibold leading-[60px] w-[656px]">
+          <p className=" text-center text-paragraph text-[48px] font-semibold leading-[60px] w-full md:w-[656px]">
             How it works.
           </p>
-          <p className=" text-center text-gray80 font-normal leading-8 text-[24px]  w-[541px]">
+          <p className=" text-center text-gray80 font-normal leading-8 text-[24px] w-full  md:w-[541px]">
             Zella Africa quick and easy to use. Follow the steps provided here.
           </p>
         </div>
       </div>
-      <div className=" grid grid-cols-2 gap-x-8 gap-y-[60px] relative">
-        <div className=" absolute right-[-40px] top-[-104px]">
+      <div className=" grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-[60px] relative">
+        <div className=" absolute right-[-40px] top-[-104px] hidden sm:flex">
           <svg
             width="173"
             height="173"

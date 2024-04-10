@@ -212,8 +212,22 @@ export const TwitterXIcon =()=>{
     
 }
 
+export const ChevronRightIcon =()=>{
+  return  <svg
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path
+    d="M12.1712 12.0005L9.34277 9.17203L10.757 7.75781L14.9996 12.0005L10.757 16.2431L9.34277 14.8289L12.1712 12.0005Z"
+    fill="#9C2097"
+  />
+</svg>
+}
 
-export const Ecllipse3Icon =()=>{
+export const Ellipse3IconBig =()=>{
     return <svg width="156" height="156" viewBox="0 0 156 156" fill="none" xmlns="http://www.w3.org/2000/svg">
     <g filter="url(#filter0_d_777_10195)">
     <circle cx="78" cy="66" r="64" fill="url(#paint0_linear_777_10195)"/>
@@ -245,7 +259,7 @@ export const Ecllipse3Icon =()=>{
 }
 
 
-export const Eclipse04Icon =()=>{
+export const Ellipse04Icon =()=>{
     return <svg width="367" height="368" viewBox="0 0 367 368" fill="none" xmlns="http://www.w3.org/2000/svg">
     <g filter="url(#filter0_d_777_10166)">
     <circle cx="183.471" cy="156.292" r="151.126" transform="rotate(-16.0515 183.471 156.292)" fill="url(#paint0_linear_777_10166)"/>
@@ -274,4 +288,67 @@ export const Eclipse04Icon =()=>{
     </defs>
     </svg>
     
+}
+
+
+export const Ellipse3IconSmall =()=>{
+  return <svg width="116" height="116" viewBox="0 0 116 116" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g filter="url(#filter0_d_695_14944)">
+  <circle cx="57.6517" cy="49.6517" r="48" transform="rotate(-34.0738 57.6517 49.6517)" fill="url(#paint0_linear_695_14944)"/>
+  <circle cx="57.6517" cy="49.6517" r="48" transform="rotate(-34.0738 57.6517 49.6517)" fill="url(#paint1_linear_695_14944)" fill-opacity="0.2"/>
+  </g>
+  <defs>
+  <filter id="filter0_d_695_14944" x="0.138579" y="0.259545" width="115.027" height="115.026" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+  <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+  <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+  <feOffset dy="8.12105"/>
+  <feGaussianBlur stdDeviation="4.7542"/>
+  <feComposite in2="hardAlpha" operator="out"/>
+  <feColorMatrix type="matrix" values="0 0 0 0 0.857564 0 0 0 0 0.857564 0 0 0 0 0.857564 0 0 0 0.25 0"/>
+  <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_695_14944"/>
+  <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_695_14944" result="shape"/>
+  </filter>
+  <linearGradient id="paint0_linear_695_14944" x1="87.5317" y1="87.9317" x2="14.9317" y2="7.53169" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#D443CE"/>
+  <stop offset="0.590689" stop-color="#F8D1F7"/>
+  <stop offset="1" stop-color="white"/>
+  </linearGradient>
+  <linearGradient id="paint1_linear_695_14944" x1="70.8517" y1="6.4517" x2="1.8517" y2="52.7717" gradientUnits="userSpaceOnUse">
+  <stop stop-opacity="0"/>
+  <stop offset="1"/>
+  </linearGradient>
+  </defs>
+  </svg>
+  
+}
+
+export const Ellipse04IconSmall =()=>{
+  return <svg width="113" height="206" viewBox="0 0 113 206" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g filter="url(#filter0_d_695_14943)">
+  <circle cx="103.023" cy="87.8862" r="84.425" transform="rotate(-16.0515 103.023 87.8862)" fill="url(#paint0_linear_695_14943)"/>
+  <circle cx="103.023" cy="87.8862" r="84.425" transform="rotate(-16.0515 103.023 87.8862)" fill="url(#paint1_linear_695_14943)" fill-opacity="0.2"/>
+  </g>
+  <defs>
+  <filter id="filter0_d_695_14943" x="0.536451" y="0.807362" width="204.972" height="204.972" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+  <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+  <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+  <feOffset dy="15.4072"/>
+  <feGaussianBlur stdDeviation="9.01962"/>
+  <feComposite in2="hardAlpha" operator="out"/>
+  <feColorMatrix type="matrix" values="0 0 0 0 0.857564 0 0 0 0 0.857564 0 0 0 0 0.857564 0 0 0 0.25 0"/>
+  <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_695_14943"/>
+  <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_695_14943" result="shape"/>
+  </filter>
+  <linearGradient id="paint0_linear_695_14943" x1="155.577" y1="155.215" x2="27.8843" y2="13.8033" gradientUnits="userSpaceOnUse">
+  <stop stop-color="#D443CE"/>
+  <stop offset="0.590689" stop-color="#F8D1F7"/>
+  <stop offset="1" stop-color="white"/>
+  </linearGradient>
+  <linearGradient id="paint1_linear_695_14943" x1="126.239" y1="11.9038" x2="4.87854" y2="93.3738" gradientUnits="userSpaceOnUse">
+  <stop stop-opacity="0"/>
+  <stop offset="1"/>
+  </linearGradient>
+  </defs>
+  </svg>
+  
 }

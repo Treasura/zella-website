@@ -7,17 +7,17 @@ const Bridge = () => {
     <section className=" container mx-auto py-[116px] flex flex-col gap-[56px]">
       <div className=" flex justify-center">
         <div className="flex flex-col gap-8 items-center ">
-          <p className=" text-center text-paragraph text-[48px] font-semibold leading-[60px] w-[656px]">
+          <p className=" text-center text-paragraph text-[36px] sm:text-[48px] font-semibold leading-[44px] sm:leading-[60px] w-full lg:w-[656px]">
             We bridge the gap between you and{" "}
             <span className=" text-primary90 italic">your assets. </span>{" "}
           </p>
-          <p className=" text-center text-gray80 font-normal leading-8 text-[24px]  w-[541px]">
+          <p className=" text-center text-gray80 font-normal leading-6 sm:leading-8 text-[16px] sm:text-[24px]  w-full lg:w-[541px]">
             Zella Africa gives you access to an easy and secure way of turning
             your digital assets into cash instantly.
           </p>
         </div>
       </div>
-      <div className=" grid grid-cols-2 gap-x-8 gap-y-[42px]">
+      <div className=" grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-[42px]">
         <BridgeCards
         type={1}
       

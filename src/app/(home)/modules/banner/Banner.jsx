@@ -2,6 +2,10 @@ import {
   AppleIcon,
   Eclipse04Icon,
   Ecllipse3Icon,
+  Ellipse04Icon,
+  Ellipse04IconSmall,
+  Ellipse3IconBig,
+  Ellipse3IconSmall,
   GooglePlayIcon,
 } from "@/assets";
 import StoreButton from "@/components/storeButton/StoreButton";
@@ -11,18 +15,21 @@ import React from "react";
 const Banner = () => {
   return (
     <div className="bg-[#FDF7FD]">
-      <div className=" grid grid-cols-2 container mx-auto ">
-        <div className=" pt-[131px] flex flex-col gap-8 ">
-          <h1 className=" text-[64px] font-semibold text-paragraph leading-[80px]">
+      <div className=" grid grid-cols-1 lg:grid-cols-2 container mx-auto  ">
+        <div className="pt-[52px] lg:pt-[131px] flex flex-col gap-4 sm:gap-8 ">
+          <div className="lg:w-[567px] w-full">
+          <h1 className=" text-[36px] sm:text-[64px] font-semibold text-paragraph leading-[44px] sm:leading-[80px]">
             Sell your crypto assets{" "}
             <span className=" text-primary90 italic">seamlessly. </span>{" "}
           </h1>
-          <div className=" flex flex-col gap-10 w-[567px]">
-            <p className=" text-[24px] font-normal text-gray80 leading-[32px]">
+          </div>
+       
+          <div className=" flex flex-col gap-8 sm:gap-10 lg:w-[567px] w-full">
+            <p className=" text-[16px] sm:text-[24px] font-normal text-gray80 leading-[24px] md:leading-[32px]">
               Zella Africa gives you access to an easy and secure way of turning
               your digital assets into cash instantly.
             </p>
-            <div className=" flex items-center gap-6">
+            <div className=" flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
               <StoreButton
                 icon={<GooglePlayIcon />}
                 heading={"GET IT ON"}
@@ -36,14 +43,20 @@ const Banner = () => {
             </div>
           </div>
         </div>
-        <div className="relative  mt-[71px] ml-[70px]">
-          <div className=" z-10 relative bg-[url('/banner-img.png')] bg-cover bg-no-repeat w-[659px] h-[720px] "></div>
+        <div className="relative mt-[47px]  lg:mt-[71px] lg:ml-[71px] w-full sm:w-[428px]  h-[498px] lg:w-[528px]  lg:h-[598px]  xl:w-[659px]  xl:h-[725px]">
+          <div className=" z-10 relative bg-[url('/banner-img.png')] bg-cover bg-no-repeat w-full h-full "></div>
           <div className=" absolute left-[-40px] top-[-4px]">
-            <Ecllipse3Icon />
+            <Ellipse3IconBig />
           </div>
-          <div className=" absolute bottom-[0px] right-[-80px]">
-            <Eclipse04Icon />
+          <div className="absolute bottom-[0px] right-[0px]">
+            <Ellipse04Icon />
           </div>{" "}
+          {/* <div className=" xl:hidden absolute left-[-20px] top-[-4px]">
+            <Ellipse3IconSmall />
+          </div>
+          <div className="xl:hidden absolute bottom-[0px] right-[0px]">
+            <Ellipse04IconSmall />
+          </div>{" "} */}
         </div>
       </div>
     </div>

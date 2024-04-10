@@ -23,7 +23,7 @@ const FaqCard = ({ question, answer }) => {
       cursor-pointer transition-all duration-500 rounded-[12px] border-[#ECEDEF] border-[1px] `}
     >
       <div className=" flex flex-row items-center justify-between ">
-        <p className=" text-[20px] font-medium leading-[30px] text-header">
+        <p className=" text-base sm:text-[20px] font-medium leading-6 sm:leading-[30px] text-header">
           {question}
         </p>
         <div
@@ -36,7 +36,7 @@ const FaqCard = ({ question, answer }) => {
       </div>
 
       <div className={` overflow-hidden   duration-500`}>
-        <p className=" leading-[24px] text-gray-700 text-base font-normal ">
+        <p className="leading=[21px] sm:leading-[24px] text-gray-700 text-sm sm:text-base font-normal ">
           {answer}
         </p>
       </div>
