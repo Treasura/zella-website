@@ -7,12 +7,26 @@ import {
   Logo,
 } from "@/assets";
 import Link from "next/link";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import ReactPortal from "../portal/ReactPortal";
 import StoreButton from "../storeButton/StoreButton";
+import "aos/dist/aos.css"
+import Aos from "aos";
 
-const Navbar = () => {
+const Navbar = ({privacyLayout}) => {
   const [isOpen, setIsOpen] = useState(false);
+
+  useEffect(()=>{
+    Aos.init({
+      offset: 100,
+      duration: 400,
+      easing: 'ease-in-sine',
+      delay: 0,
+      
+    });
+  }, [])
+
+
   const links = [""];
   return (
     <nav className=" bg-[#FDF7FD]">
@@ -23,26 +37,26 @@ const Navbar = () => {
 
         <div className=" lg:flex items-center gap-[48px] hidden">
           <Link
-            className=" text-[20px] leading-[30px] font-normal"
-            href={"#howItWOrks"}
+            className=" hover:text-[#9C2097] text-[20px] leading-[30px] font-normal"
+            href={privacyLayout ? '/' :"#how"}
           >
             How it works
           </Link>
           <Link
-            className=" text-[20px] leading-[30px] font-normal"
-            href={"#aboutUs"}
+            className=" hover:text-[#9C2097] text-[20px] leading-[30px] font-normal"
+            href={ privacyLayout ? '/' : "#aboutUs"}
           >
             About Us
           </Link>
           <Link
-            className=" text-[20px] leading-[30px] font-normal"
-            href={"#faq"}
+            className=" hover:text-[#9C2097] text-[20px] leading-[30px] font-normal"
+            href={privacyLayout ? '/' :"#faq"}
           >
             FAQs
           </Link>
           <Link
-            className=" text-[20px] leading-[30px] font-normal"
-            href={"#contact"}
+            className=" hover:text-[#9C2097] text-[20px] leading-[30px] font-normal"
+            href={privacyLayout ? '/' :"#contact"}
           >
             Contact
           </Link>

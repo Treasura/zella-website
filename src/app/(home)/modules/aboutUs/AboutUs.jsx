@@ -13,7 +13,7 @@ const AboutUs = () => {
             We’re bridging the gap between you and your crypto assets
           </p>
         </div>
-        <div className=" h-3 border-t-[1px] border-b-[1px] border-dotted border-primary50" />
+        {/* <div className=" h-3 border-t-[1px] border-b-[1px] border-dotted border-primary50" /> */}
         <div className=" flex flex-col gap-[78px]">
           <div className=" gap-6 flex flex-col w-full sm:w-[477px]">
             <h6 className=" leading-[44px] text-[36px] font-medium text-neutral-50">

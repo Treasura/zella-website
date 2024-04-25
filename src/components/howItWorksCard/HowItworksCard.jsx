@@ -2,7 +2,7 @@ import React from "react";
 
 const HowItworksCard = ({ number, title, description, lastItem }) => {
   return (
-    <div className={` z-10 rounded-[32px] py-3 px-10 ${lastItem ? ' bg-paragraph' : ' bg-nuetral10'}`}>
+    <div     data-aos="fade-up" className={` z-10 rounded-[32px] py-3 px-10 ${lastItem ? ' bg-paragraph' : ' bg-nuetral10'}`}>
       <div className=" w-full sm:w-[417px] flex flex-col gap-0 lg:gap-3 ">
         <h5 className=" text-primary40 text-[20px] sm:text-[36px] font-medium leading-[44px]">
           {number}

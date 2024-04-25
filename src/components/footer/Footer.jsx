@@ -1,3 +1,4 @@
+"use client"
 import {
   AppleIcon,
   FacebookIcon,
@@ -6,17 +7,23 @@ import {
   Logo,
   TwitterXIcon,
 } from "@/assets";
-import React from "react";
+import React, { useState } from "react";
 import StoreButton from "../storeButton/StoreButton";
 import Link from "next/link";
 
 const Footer = () => {
+  const [fbIn, setFbIn]= useState(false)
+  const [xIn, setXIn] = useState(false)
+  const [IgIn,  setIgIn] = useState(false)
   return (
     <footer id="contact" className=" bg-nuetral10 pt-[64px] pb-[125px]">
       <div className=" container mx-auto">
         <div className=" flex flex-col lg:flex-row items-start justify-between gap-8 lg:gap-0">
           <div className=" flex flex-col gap-[32px] w-[245px]">
-            <Logo />
+            <Link href={"/"}>
+              <Logo />
+            </Link>
+
             <p className=" text-[20px] leading-[30px] font-normal text-mastBlue80">
               Converting crypto to cash made super easy.
             </p>
@@ -27,12 +34,18 @@ const Footer = () => {
                 Contact Us
               </h6>
               <div className=" flex flex-col gap-[16px]">
-                <p className="leading-[30px] text-[20px] font-normal text-mastBlue80">
+                <a
+                  href="mailto:"
+                  className=" hover:text-primary90 leading-[30px] text-[20px] font-normal text-mastBlue80"
+                >
                   hellozella@gmail.com
-                </p>
-                <p className="leading-[30px] text-[20px] font-normal text-mastBlue80">
+                </a>
+                <a
+                  href="tel:+"
+                  className=" hover:text-primary90 leading-[30px] text-[20px] font-normal text-mastBlue80"
+                >
                   +234 (0) 7058755361
-                </p>
+                </a>
               </div>
             </div>
             <div className={" flex lg:hidden  flex-col gap-[32px]"}>
@@ -42,7 +55,7 @@ const Footer = () => {
               <div className="flex flex-col gap-[16px]">
                 <Link
                   className="leading-[30px] text-[20px] font-normal text-mastBlue80"
-                  href={""}
+                  href={"/privacyPolicy"}
                 >
                   Privacy Policy
                 </Link>
@@ -60,24 +73,43 @@ const Footer = () => {
               Social media
             </h6>
             <div className=" flex flex-col gap-[16px]">
-              <div className=" flex items-center gap-3">
-                <FacebookIcon />
-                <p className=" text-paragraph text-[20px] leading-[30px] font-normal">
-                  Facebook
-                </p>
-              </div>
-              <div className=" flex items-center gap-3">
-                <InstagramIcon />
-                <p className=" text-paragraph text-[20px] leading-[30px] font-normal">
-                  Instagram
-                </p>
-              </div>
-              <div className=" flex items-center gap-3">
-                <TwitterXIcon />
-                <p className=" text-paragraph text-[20px] leading-[30px] font-normal">
-                  X (FKA Twitter)
-                </p>
-              </div>
+              <Link onMouseEnter={()=>{
+                setFbIn(true)
+              }} onMouseLeave={()=>{
+                setFbIn(false)
+              }}  href={"/"}>
+                <div className="hover:text-primary90 flex items-center gap-3">
+                  <FacebookIcon color={ fbIn && '#9C2097'}  />
+                  <p className="hover:text-primary90 text-paragraph text-[20px] leading-[30px] font-normal">
+                    Facebook
+                  </p>
+                </div>
+              </Link>
+
+              <Link onMouseEnter={()=>{
+                setIgIn(true)
+              }} onMouseLeave={()=>{
+                setIgIn(false)
+              }} href={"/"}>
+                <div className=" flex items-center gap-3">
+                  <InstagramIcon color={IgIn && '#9C2097'} />
+                  <p className=" hover:text-primary90 text-paragraph text-[20px] leading-[30px] font-normal">
+                    Instagram
+                  </p>
+                </div>
+              </Link>
+              <Link onMouseEnter={()=>{
+                setXIn(true)
+              }} onMouseLeave={()=>{
+                setXIn(false)
+              }} href={"/"}>
+                <div className=" flex items-center gap-3">
+                  <TwitterXIcon color={xIn && '#9C2097'} />
+                  <p className="hover:text-primary90 text-paragraph text-[20px] leading-[30px] font-normal">
+                    X (FKA Twitter)
+                  </p>
+                </div>
+              </Link>
             </div>
           </div>
           <div className={" hidden lg:flex flex-col gap-[32px]"}>
@@ -86,14 +118,14 @@ const Footer = () => {
             </h6>
             <div className="flex flex-col gap-[16px]">
               <Link
-                className="leading-[30px] text-[20px] font-normal text-mastBlue80"
-                href={""}
+                className=" hover:text-primary90 cursor-pointer leading-[30px] text-[20px] font-normal text-mastBlue80"
+                href={"/privacyPolicy"}
               >
                 Privacy Policy
               </Link>
               <Link
-                className="leading-[30px] text-[20px] font-normal text-mastBlue80"
-                href={""}
+                className="hover:text-primary90 cursor-pointer leading-[30px] text-[20px] font-normal text-mastBlue80"
+                href={"/terms-of-use"}
               >
                 Terms of service
               </Link>

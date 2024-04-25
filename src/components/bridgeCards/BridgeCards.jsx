@@ -3,7 +3,7 @@ import React from "react";
 const BridgeCards = ({ icon, title, description, bgColor, type }) => {
 
   return (
-    <div className={` flex flex-col gap-6 rounded-[32px] p-6 ${type === 1 ? 'bg-[#FDF7FD]' :'bg-[#FFFAF0]' }`}>
+    <div     data-aos="fade-up" className={` flex flex-col gap-6 rounded-[32px] p-6 ${type === 1 ? 'bg-[#FDF7FD]' :'bg-[#FFFAF0]' }`}>
       <div className={` w-[72px] h-[72px] ${type === 1 ? ' bg-nuetral10' : ' bg-[#FFF6E5]'}   rounded-full flex items-center justify-center`}>
         {icon}
       </div>

@@ -4,28 +4,29 @@ import "../globals.css";
 import Navbar from "@/components/navbar/Navbar";
 import Footer from "@/components/footer/Footer";
 
+
 const inter = Inter({ subsets: ["latin"] });
 
-// Font files can be colocated inside of `pages`
+
 const graphik = localFont({
   src: [
     {
-      path: "./GraphikRegular.otf",
+      path: "../GraphikRegular.otf",
       weight: "400",
       style: "normal",
     },
     {
-      path: "./GraphikMedium.otf",
+      path: "../GraphikMedium.otf",
       weight: "500",
       style: "normal",
     },
     {
-      path: "./GraphikSemibold.otf",
+      path: "../GraphikSemibold.otf",
       weight: "600",
       style: "normal",
     },
     {
-      path: "./GraphikBold.otf",
+      path: "../GraphikBold.otf",
       weight: "700",
       style: "normal",
     },

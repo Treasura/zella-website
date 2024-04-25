@@ -23,10 +23,12 @@ module.exports = {
         "primary40": "#E580E1",
         "primary50": "#E16BDC",
         "gray80": "#565C6B",
+        "gray90": "#434A5B",
         "nuetral10": "#FAEBFA",
         "nuetral0": "#FDF7FD",
         "header": "#5D005A",
-        "mastBlue80": "#233E4C"
+        "mastBlue80": "#233E4C",
+        "mastBlue70": "#3B5460"
       }
     },
   },

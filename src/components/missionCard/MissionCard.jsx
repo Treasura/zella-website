@@ -3,6 +3,7 @@ import React from "react";
 const MissionCard = ({ number, title, description }) => {
   return (
     <div
+    data-aos="fade-up"
       className={`rounded-[16px] py-8 px-[24px] bg-[#140014] flex flex-col gap-10 `}
     >
       <h5 className=" text-primary40  text-[36px] sm:text-[48px] leading-[44px] sm:leading-[48px] font-normal ">
