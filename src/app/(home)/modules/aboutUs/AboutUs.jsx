@@ -31,7 +31,7 @@ const AboutUs = () => {
 
 
           <div className=" flex justify-end">
-            <div className=" flex flex-col gap-8 w-[844px]">
+            <div className=" flex flex-col gap-6 sm:gap-8 w-[844px]">
               <div className=" grid grid-cols-1 gap-y-8 lg:grid-cols-2 lg:gap-x-8 ">
                 <MissionCard
                   number={"01"}
@@ -57,14 +57,14 @@ const AboutUs = () => {
               /> */}
               <div className=" grid gap-y-8  grid-cols-1 lg:grid-cols-2 lg:gap-x-8">
               <MissionCard
-                  number={"04"}
+                  number={"03"}
                   title={"24/7 Support: "}
                   description={
                     "We take your financial matters seriously. That's why they have a well-trained customer support team ready to assist you with any concerns you may have."
                   }
                 />
                 <MissionCard
-                  number={"05"}
+                  number={"04"}
                   title={"Security Measures: "}
                   description={
                     "Unlike other apps, we don't hold onto your money in a wallet. This means you're less likely to encounter any fraudulent activity while using the app"
