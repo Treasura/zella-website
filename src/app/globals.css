@@ -12,6 +12,7 @@ html {
     font-weight: 400;
     line-height: 28px;
     color: #434a5b;
+    text-align: justify;
   }
   .no-scrollbar::-webkit-scrollbar {
     display: none;

@@ -10,9 +10,9 @@ const Faq = () => {
           <h6 className=" text-paragraph font-semibold text-[36px] sm:text-[48px] leading-[44px] sm:leading-[60px]">
             Frequestly asked questions
           </h6>
-          <p className=" text-gray80 font-normal text-base sm:text-[24px] leading-6 sm:leading-[32px]">
+          {/* <p className=" text-gray80 font-normal text-base sm:text-[24px] leading-6 sm:leading-[32px]">
             We’ve curated some answers for you.
-          </p>
+          </p> */}
         </div>
         <div className=" grid gap-8  grid-cols-1 lg:grid-cols-2 ">
           <FaqCard

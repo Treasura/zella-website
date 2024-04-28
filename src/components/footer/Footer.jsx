@@ -61,7 +61,7 @@ const Footer = () => {
                 </Link>
                 <Link
                   className="leading-[30px] text-[20px] font-normal text-mastBlue80"
-                  href={""}
+                  href={"/terms-of-use"}
                 >
                   Terms of service
                 </Link>

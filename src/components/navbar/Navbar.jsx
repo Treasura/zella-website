@@ -168,7 +168,7 @@ const Navbar = ({privacyLayout}) => {
               </div>
             </Link>
           </div>
-          <div className=" flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
+          <div className=" flex flex-row justify-center items-center gap-4 sm:gap-6">
             <StoreButton
               icon={<GooglePlayIcon />}
               heading={"GET IT ON"}

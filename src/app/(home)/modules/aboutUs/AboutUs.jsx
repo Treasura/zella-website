@@ -5,6 +5,7 @@ const AboutUs = () => {
   return (
     <section id="aboutUs" className=" bg-paragraph  py-[93px]">
       <div className=" container mx-auto flex flex-col gap-[56px]">
+        <div className="">
         <div className=" gap-4 flex flex-col w-[100%] md:w-[800px]">
           <h6 className="leading-[30px} sm:leading-[32px] text-[20px] sm:text-[24px] font-normal text-nuetral0 ">
             About Us
@@ -13,9 +14,7 @@ const AboutUs = () => {
             We’re bridging the gap between you and your crypto assets
           </p>
         </div>
-        {/* <div className=" h-3 border-t-[1px] border-b-[1px] border-dotted border-primary50" /> */}
-        <div className=" flex flex-col gap-[78px]">
-          <div className=" gap-6 flex flex-col w-full sm:w-[477px]">
+        <div className=" gap-6 flex flex-col w-full sm:w-[477px]">
             <h6 className=" leading-[44px] text-[36px] font-medium text-neutral-50">
               OUR MISSION
             </h6>
@@ -24,6 +23,13 @@ const AboutUs = () => {
               and receive cash without stress.
             </p>
           </div>
+        </div>
+      
+        {/* <div className=" h-3 border-t-[1px] border-b-[1px] border-dotted border-primary50" /> */}
+        <div className=" flex flex-col gap-[78px]">
+        
+
+
           <div className=" flex justify-end">
             <div className=" flex flex-col gap-8 w-[844px]">
               <div className=" grid grid-cols-1 gap-y-8 lg:grid-cols-2 lg:gap-x-8 ">
@@ -42,13 +48,13 @@ const AboutUs = () => {
                   }
                 />
               </div>
-              <MissionCard
+              {/* <MissionCard
                 number={"03"}
                 title={"Enhanced Security: "}
                 description={
                   "At Zella, your safety is our priority. We've implemented top-notch security measures to protect your transactions and personal information. With encryption protocols and advanced authentication methods, you can trust that your assets are secure while using our platform."
                 }
-              />
+              /> */}
               <div className=" grid gap-y-8  grid-cols-1 lg:grid-cols-2 lg:gap-x-8">
               <MissionCard
                   number={"04"}

@@ -20,7 +20,7 @@ const FaqCard = ({ question, answer }) => {
       <div    className={` flex flex-col ${
         true ? "gap-[10px]" : "gap-0"
       } py-[21px] px-8 ${isOpen ? " bg-white" : "bg-white"}
-      ${isOpen ? " max-h-[400px]" : "max-h-[71px]"}
+      ${isOpen ? " max-h-[400px]" : "max-h-[70px]"}
       cursor-pointer transition-all duration-500 rounded-[12px] border-[#ECEDEF] border-[1px] `}>
         <div className=" flex flex-row items-center justify-between ">
           <p className=" text-base sm:text-[20px] font-medium leading-6 sm:leading-[30px] text-header">
