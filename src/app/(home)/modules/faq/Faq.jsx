@@ -21,7 +21,7 @@ const Faq = () => {
               "At Zella, we support a wide range of cryptocurrencies, including but not limited to Bitcoin (BTC), Ethereum (ETH), Solana(SOL), Tether(USDT), and many others. We're constantly expanding our supported cryptocurrencies, so be sure to check our platform for the most up-to-date list"
             }
           />
-          <FaqCard question={"What countries do you support for payout"} answer={"We facilitate cashouts in various countries across the globe. Currently, we support cashouts in [list of supported countries]. We're continuously working to expand our reach and provide our services to more regions."} />
+          <FaqCard question={"What countries do you support for payout"} answer={"We facilitate cashouts in various countries across the globe. Currently, we support cashouts in Nigeria. We're continuously working to expand our reach and provide our services to more regions."} />
           <FaqCard
             question={"How long does it take to convert crypto to cash"}
             answer={'We understand the importance of timely transactions. With Zella, you can convert your cryptocurrencies to cash quickly and efficiently. In most cases, the conversion process takes less than 5 minutes, ensuring a seamless experience for our users. However, please note that occasional downtimes or network congestion may cause slight delays.'}

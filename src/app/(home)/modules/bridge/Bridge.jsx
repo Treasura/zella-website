@@ -17,7 +17,7 @@ const Bridge = () => {
           </p>
         </div>
       </div>
-      <div className=" grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-[42px]">
+      <div className=" grid grid-cols-1 lg:grid-cols-2 gap-x-8  gap-y-4 sm:gap-y-[42px]">
         <BridgeCards
         type={1}
       

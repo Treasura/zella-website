@@ -31,8 +31,8 @@ const AboutUs = () => {
 
 
           <div className=" flex justify-end">
-            <div className=" flex flex-col gap-6 sm:gap-8 w-[844px]">
-              <div className=" grid grid-cols-1 gap-y-8 lg:grid-cols-2 lg:gap-x-8 ">
+            <div className=" flex flex-col gap-4 sm:gap-8 w-[844px]">
+              <div className=" grid grid-cols-1 gap-y-4 sm:gap-y-8 lg:grid-cols-2 lg:gap-x-8 ">
                 <MissionCard
                   number={"01"}
                   title={"Quick Transfers: "}
@@ -55,7 +55,7 @@ const AboutUs = () => {
                   "At Zella, your safety is our priority. We've implemented top-notch security measures to protect your transactions and personal information. With encryption protocols and advanced authentication methods, you can trust that your assets are secure while using our platform."
                 }
               /> */}
-              <div className=" grid gap-y-8  grid-cols-1 lg:grid-cols-2 lg:gap-x-8">
+              <div className=" grid gap-y-4 sm:gap-y-8  grid-cols-1 lg:grid-cols-2 lg:gap-x-8">
               <MissionCard
                   number={"03"}
                   title={"24/7 Support: "}

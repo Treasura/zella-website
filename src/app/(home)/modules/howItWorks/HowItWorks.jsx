@@ -3,7 +3,10 @@ import React from "react";
 
 const HowItWorks = () => {
   return (
-    <section id="howItWOrks" className=" container mx-auto pb-[169px] flex flex-col gap-[56px]">
+    <section
+      id="howItWOrks"
+      className=" container mx-auto pb-[169px] flex flex-col gap-[56px]"
+    >
       <div className=" flex justify-center">
         <div className="flex flex-col gap-4 items-center ">
           <p className=" text-center text-paragraph text-[48px] font-semibold leading-[60px] w-full md:w-[656px]">
@@ -14,7 +17,7 @@ const HowItWorks = () => {
           </p>
         </div>
       </div>
-      <div className=" grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-[60px] relative">
+      <div className=" grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-4 sm:gap-y-[60px] relative">
         <div className=" absolute right-[-40px] top-[-104px] hidden sm:flex">
           <svg
             width="173"
