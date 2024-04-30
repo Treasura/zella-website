@@ -17,41 +17,35 @@ const Bridge = () => {
           </p>
         </div>
       </div>
-      <div className=" grid grid-cols-1 lg:grid-cols-2 gap-x-8  gap-y-4 sm:gap-y-[42px]">
+      <div className=" grid grid-cols-1 lg:grid-cols-2 sm:gap-x-8  gap-y-4 sm:gap-y-[42px]">
         <BridgeCards
-        type={1}
-      
+          type={1}
           icon={<CoinsHandIcon />}
-          title={"Sell Cryptocurrency:"}
+          title={"Best Rate"}
           description={
-            "Easily sell your Bitcoin, Ethereum, or any other 10+ supported cryptocurrency."
+            "Easily sell your Bitcoin, Ethereum, and other supported crypto at the best rate."
           }
         />
 
         <BridgeCards
-  
-  
           icon={<ZapIcon />}
-          title={"Fast Transactions:"}
+          title={"Fast Transactions"}
           description={
-            "Receive funds directly into your bank account within minutes."
+            " Receive funds directly into your bank account within 60 seconds."
           }
         />
 
         <BridgeCards
-    
-  
           icon={<LockIcon />}
-          title={"Secure Platform:"}
+          title={"Secure Platform"}
           description={
             "Easily sell your Bitcoin, Ethereum, or any other 10+ supported cryptocurrency."
           }
         />
         <BridgeCards
-            type={1}
-   
-          icon={<FaceIcon/>}
-          title={"User-Friendly Interface:"}
+          type={1}
+          icon={<FaceIcon />}
+          title={"User-Friendly Interface"}
           description={
             "Zella’s intuitive design makes it simple for anyone to sell crypto."
           }

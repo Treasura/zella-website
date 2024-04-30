@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import {
   AppleIcon,
   FacebookIcon,
@@ -12,13 +12,13 @@ import StoreButton from "../storeButton/StoreButton";
 import Link from "next/link";
 
 const Footer = () => {
-  const [fbIn, setFbIn]= useState(false)
-  const [xIn, setXIn] = useState(false)
-  const [IgIn,  setIgIn] = useState(false)
+  const [fbIn, setFbIn] = useState(false);
+  const [xIn, setXIn] = useState(false);
+  const [IgIn, setIgIn] = useState(false);
   return (
     <footer id="contact" className=" bg-nuetral10 pt-[64px] pb-[125px]">
       <div className=" container mx-auto">
-        <div className=" flex flex-col lg:flex-row items-start justify-between gap-8 lg:gap-0">
+        <div className=" flex flex-col xl:flex-row items-start justify-between gap-8 xl:gap-0">
           <div className=" flex flex-col gap-[32px] w-[245px]">
             <Link href={"/"}>
               <Logo />
@@ -48,7 +48,7 @@ const Footer = () => {
                 </a>
               </div>
             </div>
-            <div className={" flex lg:hidden  flex-col gap-[32px]"}>
+            <div className={" flex xl:hidden  flex-col gap-[32px]"}>
               <h6 className=" text-header text-[18px] leading-[28px] font-semibold">
                 Legal
               </h6>
@@ -73,38 +73,50 @@ const Footer = () => {
               Social media
             </h6>
             <div className=" flex flex-col gap-[16px]">
-              <Link onMouseEnter={()=>{
-                setFbIn(true)
-              }} onMouseLeave={()=>{
-                setFbIn(false)
-              }}  href={"/"}>
+              <Link
+                onMouseEnter={() => {
+                  setFbIn(true);
+                }}
+                onMouseLeave={() => {
+                  setFbIn(false);
+                }}
+                href={"https://www.facebook.com/profile.php?id=61558656683519"}
+              >
                 <div className="hover:text-primary90 flex items-center gap-3">
-                  <FacebookIcon color={ fbIn && '#9C2097'}  />
+                  <FacebookIcon color={fbIn && "#9C2097"} />
                   <p className="hover:text-primary90 text-paragraph text-[20px] leading-[30px] font-normal">
                     Facebook
                   </p>
                 </div>
               </Link>
 
-              <Link onMouseEnter={()=>{
-                setIgIn(true)
-              }} onMouseLeave={()=>{
-                setIgIn(false)
-              }} href={"/"}>
+              <Link
+                onMouseEnter={() => {
+                  setIgIn(true);
+                }}
+                onMouseLeave={() => {
+                  setIgIn(false);
+                }}
+                href={"https://www.instagram.com/zella.africa?igsh=bWVya21xNTdxbWRm"}
+              >
                 <div className=" flex items-center gap-3">
-                  <InstagramIcon color={IgIn && '#9C2097'} />
+                  <InstagramIcon color={IgIn && "#9C2097"} />
                   <p className=" hover:text-primary90 text-paragraph text-[20px] leading-[30px] font-normal">
                     Instagram
                   </p>
                 </div>
               </Link>
-              <Link onMouseEnter={()=>{
-                setXIn(true)
-              }} onMouseLeave={()=>{
-                setXIn(false)
-              }} href={"/"}>
+              <Link
+                onMouseEnter={() => {
+                  setXIn(true);
+                }}
+                onMouseLeave={() => {
+                  setXIn(false);
+                }}
+                href={"https://x.com/zellaafrica?s=21&t=hZoyTihTqWDPxF3Aslh7Iw"}
+              >
                 <div className=" flex items-center gap-3">
-                  <TwitterXIcon color={xIn && '#9C2097'} />
+                  <TwitterXIcon color={xIn && "#9C2097"} />
                   <p className="hover:text-primary90 text-paragraph text-[20px] leading-[30px] font-normal">
                     X (FKA Twitter)
                   </p>
@@ -112,7 +124,7 @@ const Footer = () => {
               </Link>
             </div>
           </div>
-          <div className={" hidden lg:flex flex-col gap-[32px]"}>
+          <div className={" hidden xl:flex flex-col gap-[32px]"}>
             <h6 className=" text-header text-[18px] leading-[28px] font-semibold">
               Legal
             </h6>

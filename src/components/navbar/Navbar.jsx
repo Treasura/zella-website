@@ -18,7 +18,7 @@ const Navbar = ({privacyLayout}) => {
 
   useEffect(()=>{
     Aos.init({
-      offset: 100,
+      offset: 50,
       duration: 400,
       easing: 'ease-in-sine',
       delay: 0,

@@ -14,7 +14,7 @@ const Faq = () => {
             We’ve curated some answers for you.
           </p> */}
         </div>
-        <div className=" grid gap-8  grid-cols-1 lg:grid-cols-2 ">
+        <div className=" grid gap-4  sm:gap-8  grid-cols-1 lg:grid-cols-2 ">
           <FaqCard
             question={"What cryptocurrencies do you support?"}
             answer={

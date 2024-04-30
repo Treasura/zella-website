@@ -13,7 +13,7 @@ const MissionCard = ({ number, title, description }) => {
         <h6 className=" text-nuetral0 text-[24px] sm:text-[30px] leading-8 sm:leading-[38px] font-normal ">
           {title}
         </h6>
-        <p className=" text-nuetral10 text-[12px] sn:text-[18px] leading-[18px] sm:leading-[28px] font-normal ">
+        <p className=" text-nuetral10 text-[12px] sm:text-[18px] leading-[18px] sm:leading-[28px] font-normal ">
           {description}
         </p>
       </div>
