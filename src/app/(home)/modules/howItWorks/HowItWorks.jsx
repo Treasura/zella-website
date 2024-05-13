@@ -204,8 +204,8 @@ const HowItWorks = () => {
         />
         <HowItworksCard
           number={"03"}
-          title={"Select digital assetscurrency"}
-          description={"Select the digital assetscurrency you would like to sell."}
+          title={"Select digital asset"}
+          description={"Select the digital asset you would like to sell."}
         />
         <HowItworksCard
           number={"04"}

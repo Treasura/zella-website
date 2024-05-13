@@ -286,14 +286,14 @@ const MainContent = ({ setActiveLink, activeLink }) => {
             Therefore, you are advised to deal with them in accordance with your
             level of understanding of how they work. You accept and agree that
             you are solely responsible for any decision to buy, sell, trade or
-            otherwise hold or deal with digital assetscurrency.
+            otherwise hold or deal with digital asset.
           </p>
           <p className="privacytext">
             Under no circumstances does any information contained on the
             Platform, or provided to you through your User Account or by any
             employee, agent or affiliate of Zella, constitute financial,
             investment or other professional advice. You are solely responsible
-            for any decision to store, buy or sell digital assetscurrency, and such
+            for any decision to store, buy or sell digital asset, and such
             decisions should take into account your risk tolerance and financial
             circumstances.
           </p>

@@ -39,7 +39,7 @@ const Bridge = () => {
           icon={<LockIcon />}
           title={"Secure Platform"}
           description={
-            "Easily sell your Bitcoin, Ethereum, or any other 10+ supported digital assetscurrency."
+            "Easily sell your Bitcoin, Ethereum, or any other 10+ supported digital asset."
           }
         />
         <BridgeCards
