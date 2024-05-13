@@ -72,13 +72,13 @@ const MainContent = ({ setActiveLink, activeLink }) => {
             Digital Currencies and Digital Assets (“Services”).
           </p>
           <p className=" privacytext">
-            “Digital Currencies” are digital tokens or cryptocurrencies which
-            are encrypted with cryptographic technologies and are primarily
+            “Digital Currencies” are digital tokens or digital assets which
+            are encrypted with digital assetsgraphic technologies and are primarily
             managed and stored over computer systems.
           </p>
           <p className=" privacytext">
             “Digital Assets” are digital representations of value recorded on a
-            cryptographically secured distributed ledger or similar technology.
+            digital assetsgraphically secured distributed ledger or similar technology.
           </p>
           <p className=" privacytext">
             “Fiat Currency” means the official currency of a country issued by
@@ -286,14 +286,14 @@ const MainContent = ({ setActiveLink, activeLink }) => {
             Therefore, you are advised to deal with them in accordance with your
             level of understanding of how they work. You accept and agree that
             you are solely responsible for any decision to buy, sell, trade or
-            otherwise hold or deal with cryptocurrency.
+            otherwise hold or deal with digital assetscurrency.
           </p>
           <p className="privacytext">
             Under no circumstances does any information contained on the
             Platform, or provided to you through your User Account or by any
             employee, agent or affiliate of Zella, constitute financial,
             investment or other professional advice. You are solely responsible
-            for any decision to store, buy or sell cryptocurrency, and such
+            for any decision to store, buy or sell digital assetscurrency, and such
             decisions should take into account your risk tolerance and financial
             circumstances.
           </p>

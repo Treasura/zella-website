@@ -25,7 +25,7 @@ const Footer = () => {
             </Link>
 
             <p className=" text-[20px] leading-[30px] font-normal text-mastBlue80">
-              Converting crypto to cash made super easy.
+              Converting digital assets to fiat made super easy.
             </p>
           </div>
           <div className=" flex flex-col md:flex-row gap-[56px]">
@@ -35,10 +35,10 @@ const Footer = () => {
               </h6>
               <div className=" flex flex-col gap-[16px]">
                 <a
-                  href="mailto:"
+                  href="mailto:support@zella.africa"
                   className=" hover:text-primary90 leading-[30px] text-[20px] font-normal text-mastBlue80"
                 >
-                  hellozella@gmail.com
+                  support@zella.africa
                 </a>
                 <a
                   href="tel:+"
@@ -55,7 +55,7 @@ const Footer = () => {
               <div className="flex flex-col gap-[16px]">
                 <Link
                   className="leading-[30px] text-[20px] font-normal text-mastBlue80"
-                  href={"/privacyPolicy"}
+                  href={"/privacy-policy"}
                 >
                   Privacy Policy
                 </Link>
@@ -131,7 +131,7 @@ const Footer = () => {
             <div className="flex flex-col gap-[16px]">
               <Link
                 className=" hover:text-primary90 cursor-pointer leading-[30px] text-[20px] font-normal text-mastBlue80"
-                href={"/privacyPolicy"}
+                href={"/privacy-policy"}
               >
                 Privacy Policy
               </Link>

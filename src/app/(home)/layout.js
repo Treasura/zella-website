@@ -33,12 +33,11 @@ const graphik = localFont({
   ],
 });
 
+
+
 export const metadata = {
-  title: "Zella Africa",
-  description: "Zella Africa",
-  icon: ''
-  
-  
+  title: "Zella.Africa - Sell your digital assets assets seamlessly",
+  description: 'Zella.Africa gives you access to an easy and secure way of turning your digital assets into fiat'
 };
 
 export default function RootLayout({ children }) {

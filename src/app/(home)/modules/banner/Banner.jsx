@@ -19,15 +19,15 @@ const Banner = () => {
         <div className="pt-[52px] container sm:m-0 lg:pt-[131px] flex flex-col gap-4 sm:gap-8 ">
           <div className="lg:w-[567px] w-full">
             <h1 className=" text-[36px] sm:text-[64px] font-semibold text-paragraph leading-[44px] sm:leading-[80px]">
-              Sell your crypto assets{" "}
+              Sell your digital assets{" "}
               <span className=" text-primary90 italic">seamlessly. </span>{" "}
             </h1>
           </div>
 
           <div className=" flex flex-col gap-8 sm:gap-10 lg:w-[567px] w-full">
             <p className=" text-[16px] sm:text-[24px] font-normal text-gray80 leading-[24px] md:leading-[32px]">
-              Zella Africa gives you access to an easy and secure way of turning
-              your digital assets into cash instantly.
+              Zella.Africa gives you access to an easy and secure way of turning
+              your digital assets into fiat instantly.
             </p>
             <div className=" flex flex-row items-center gap-4 sm:gap-6">
               <StoreButton

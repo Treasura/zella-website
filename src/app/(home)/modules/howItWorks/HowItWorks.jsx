@@ -13,7 +13,7 @@ const HowItWorks = () => {
             How it works.
           </p>
           <p className=" text-center text-gray80 font-normal leading-8 text-[24px] w-full  md:w-[541px]">
-            Zella Africa quick and easy to use. Follow the steps provided here.
+            Zella.Africa quick and easy to use. Follow the steps provided here.
           </p>
         </div>
       </div>
@@ -204,12 +204,12 @@ const HowItWorks = () => {
         />
         <HowItworksCard
           number={"03"}
-          title={"Select Cryptocurrency"}
-          description={"Select the cryptocurrency you would like to sell."}
+          title={"Select digital assetscurrency"}
+          description={"Select the digital assetscurrency you would like to sell."}
         />
         <HowItworksCard
           number={"04"}
-          title={"Convert to Cash"}
+          title={"Convert to fiat"}
           description={
             "Copy your wallet address and convert your asset to local currency."
           }
@@ -226,7 +226,7 @@ const HowItWorks = () => {
           number={"06"}
           title={"Transaction complete"}
           description={
-            "Yayyyy! you have successfully converted your asset to cash"
+            "Yayyyy! you have successfully converted your asset to fiat"
           }
         />
       </div>

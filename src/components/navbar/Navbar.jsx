@@ -38,7 +38,7 @@ const Navbar = ({privacyLayout}) => {
         <div className=" lg:flex items-center gap-[48px] hidden">
           <Link
             className=" hover:text-[#9C2097] text-[20px] leading-[30px] font-normal"
-            href={privacyLayout ? '/' :"#how"}
+            href={privacyLayout ? '/' :"#howItWOrks"}
           >
             How it works
           </Link>

@@ -12,8 +12,8 @@ const Bridge = () => {
             <span className=" text-primary90 italic">your assets. </span>{" "}
           </p>
           <p className=" text-center text-gray80 font-normal leading-6 sm:leading-8 text-[16px] sm:text-[24px]  w-full lg:w-[541px]">
-            Zella Africa gives you access to an easy and secure way of turning
-            your digital assets into cash instantly.
+            Zella.Africa gives you access to an easy and secure way of turning
+            your digital assets into fiat instantly.
           </p>
         </div>
       </div>
@@ -23,7 +23,7 @@ const Bridge = () => {
           icon={<CoinsHandIcon />}
           title={"Best Rate"}
           description={
-            "Easily sell your Bitcoin, Ethereum, and other supported crypto at the best rate."
+            "Easily sell your Bitcoin, Ethereum, and other supported digital assets at the best rate."
           }
         />
 
@@ -39,7 +39,7 @@ const Bridge = () => {
           icon={<LockIcon />}
           title={"Secure Platform"}
           description={
-            "Easily sell your Bitcoin, Ethereum, or any other 10+ supported cryptocurrency."
+            "Easily sell your Bitcoin, Ethereum, or any other 10+ supported digital assetscurrency."
           }
         />
         <BridgeCards
@@ -47,7 +47,7 @@ const Bridge = () => {
           icon={<FaceIcon />}
           title={"User-Friendly Interface"}
           description={
-            "Zella’s intuitive design makes it simple for anyone to sell crypto."
+            "Zella’s intuitive design makes it simple for anyone to sell digital assets."
           }
         />
       </div>

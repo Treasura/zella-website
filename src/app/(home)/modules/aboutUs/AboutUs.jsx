@@ -11,13 +11,13 @@ const AboutUs = () => {
               About Us
             </h6>
             <p className=" text-[35px] sm:text-[48px] font-semibold text-nuetral0  leading-[44px] sm:leading-[60px]">
-              We’re bridging the gap between you and your crypto assets
+              We’re bridging the gap between you and your digital assets
             </p>
           </div>
           <div className=" gap-6 flex flex-col w-full">
             <p className=" text-[20px] font-normal  text-nuetral0 leading-[30px]">
               We’re on a mission to make it easier for people to convert assets
-              and receive cash without stress.
+              and receive fiat without stress.
             </p>
           </div>
         </div>
@@ -31,7 +31,7 @@ const AboutUs = () => {
                   number={"01"}
                   title={"Quick Transfers"}
                   description={
-                    "Zella makes it easy to convert cryptocurrencies like Bitcoin into your local currency in fast and seamless, giving you a smooth experience."
+                    "Zella makes it easy to convert digital assets like Bitcoin into your local currency in fast and seamless, giving you a smooth experience."
                   }
                 />
                 <MissionCard
@@ -61,7 +61,7 @@ const AboutUs = () => {
                   number={"04"}
                   title={"Security Measures"}
                   description={
-                    "Unlike other apps, we don't hold onto your money in a wallet. This means you're less likely to encounter any fraudulent activity while using the app"
+                    "At Zella.Africa, your safety is our priority. We've implemented top-notch security measures to protect your transactions and personal information. "
                   }
                 />
               </div>
