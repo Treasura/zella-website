@@ -31,7 +31,7 @@ const AboutUs = () => {
                   number={"01"}
                   title={"Quick Transfers"}
                   description={
-                    "Zella makes it easy to convert digital assets like Bitcoin into your local currency in fast and seamless, giving you a smooth experience."
+                    "Zella makes it easy to convert digital assets like Tether into your local currency in fast and seamless, giving you a smooth experience."
                   }
                 />
                 <MissionCard

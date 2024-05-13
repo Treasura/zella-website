@@ -23,7 +23,7 @@ const Bridge = () => {
           icon={<CoinsHandIcon />}
           title={"Best Rate"}
           description={
-            "Easily sell your Bitcoin, Ethereum, and other supported digital assets at the best rate."
+            "Easily sell your digital assets at the best and competitive rates in the market."
           }
         />
 
@@ -39,7 +39,7 @@ const Bridge = () => {
           icon={<LockIcon />}
           title={"Secure Platform"}
           description={
-            "Easily sell your Bitcoin, Ethereum, or any other 10+ supported digital asset."
+            "Easily sell your digital asset with enhanced safeguard protocol against unauthorized access and fraudulent activities"
           }
         />
         <BridgeCards
