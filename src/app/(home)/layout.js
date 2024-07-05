@@ -11,22 +11,22 @@ const inter = Inter({ subsets: ["latin"] });
 const graphik = localFont({
   src: [
     {
-      path: "../GraphikRegular.otf",
+      path: "../../fonts/GraphikRegular.otf",
       weight: "400",
       style: "normal",
     },
     {
-      path: "../GraphikMedium.otf",
+      path: "../../fonts/GraphikMedium.otf",
       weight: "500",
       style: "normal",
     },
     {
-      path: "../GraphikSemibold.otf",
+      path: "../../fonts/GraphikSemibold.otf",
       weight: "600",
       style: "normal",
     },
     {
-      path: "../GraphikBold.otf",
+      path: "../../fonts/GraphikBold.otf",
       weight: "700",
       style: "normal",
     },

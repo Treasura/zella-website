@@ -38,7 +38,7 @@ const HowItWorks = () => {
                 cy="77.5"
                 r="75.5"
                 fill="url(#paint1_linear_777_10204)"
-                fill-opacity="0.2"
+                fillOpacity="0.2"
               />
             </g>
             <defs>
@@ -49,9 +49,9 @@ const HowItWorks = () => {
                 width="172.215"
                 height="172.215"
                 filterUnits="userSpaceOnUse"
-                color-interpolation-filters="sRGB"
+                colorInterpolationFilters="sRGB"
               >
-                <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                <feFlood floodOpacity="0" result="BackgroundImageFix" />
                 <feColorMatrix
                   in="SourceAlpha"
                   type="matrix"
@@ -85,9 +85,9 @@ const HowItWorks = () => {
                 y2="11.2487"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stop-color="#D443CE" />
-                <stop offset="0.590689" stop-color="#F8D1F7" />
-                <stop offset="1" stop-color="white" />
+                <stop stopColor="#D443CE" />
+                <stop offset="0.590689" stopColor="#F8D1F7" />
+                <stop offset="1" stopColor="white" />
               </linearGradient>
               <linearGradient
                 id="paint1_linear_777_10204"
@@ -97,7 +97,7 @@ const HowItWorks = () => {
                 y2="82.4075"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stop-opacity="0" />
+                <stop stopOpacity="0" />
                 <stop offset="1" />
               </linearGradient>
             </defs>
@@ -125,7 +125,7 @@ const HowItWorks = () => {
                 r="150"
                 transform="rotate(-16.0515 15.6272 153.627)"
                 fill="url(#paint1_linear_777_10205)"
-                fill-opacity="0.2"
+                fillOpacity="0.2"
               />
             </g>
             <defs>
@@ -136,9 +136,9 @@ const HowItWorks = () => {
                 width="342.228"
                 height="342.228"
                 filterUnits="userSpaceOnUse"
-                color-interpolation-filters="sRGB"
+                colorInterpolationFilters="sRGB"
               >
-                <feFlood flood-opacity="0" result="BackgroundImageFix" />
+                <feFlood floodOpacity="0" result="BackgroundImageFix" />
                 <feColorMatrix
                   in="SourceAlpha"
                   type="matrix"
@@ -172,9 +172,9 @@ const HowItWorks = () => {
                 y2="22.0022"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stop-color="#D443CE" />
-                <stop offset="0.590689" stop-color="#F8D1F7" />
-                <stop offset="1" stop-color="white" />
+                <stop stopColor="#D443CE" />
+                <stop offset="0.590689" stopColor="#F8D1F7" />
+                <stop offset="1" stopColor="white" />
               </linearGradient>
               <linearGradient
                 id="paint1_linear_777_10205"
@@ -184,7 +184,7 @@ const HowItWorks = () => {
                 y2="163.377"
                 gradientUnits="userSpaceOnUse"
               >
-                <stop stop-opacity="0" />
+                <stop stopOpacity="0" />
                 <stop offset="1" />
               </linearGradient>
             </defs>

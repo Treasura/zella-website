@@ -44,8 +44,8 @@ export const CoinsHandIcon = () => {
       <path
         d="M18.0394 11.1358C17.2762 11.68 16.3422 12 15.3334 12C12.7561 12 10.6667 9.91068 10.6667 7.33335C10.6667 4.75602 12.7561 2.66669 15.3334 2.66669C17.0041 2.66669 18.4697 3.54458 19.2941 4.86421M8.00008 26.7829H11.4805C11.9343 26.7829 12.3853 26.8369 12.8252 26.9449L16.5026 27.8385C17.3005 28.0329 18.1318 28.0518 18.938 27.8952L23.004 27.1042C24.0781 26.8949 25.0662 26.3806 25.8405 25.6274L28.7173 22.829C29.5388 22.0312 29.5388 20.7366 28.7173 19.9374C27.9776 19.2179 26.8064 19.1369 25.9696 19.7471L22.6169 22.1932C22.1367 22.5441 21.5525 22.7331 20.9516 22.7331H17.7141L19.7748 22.733C20.9364 22.733 21.8772 21.8178 21.8772 20.6879V20.2789C21.8772 19.3407 21.2208 18.5226 20.2855 18.2958L17.1049 17.5223C16.5873 17.3968 16.0572 17.3334 15.5243 17.3334C14.2379 17.3334 11.9093 18.3984 11.9093 18.3984L8.00008 20.0332M26.6667 8.66669C26.6667 11.244 24.5774 13.3334 22.0001 13.3334C19.4228 13.3334 17.3334 11.244 17.3334 8.66669C17.3334 6.08936 19.4228 4.00002 22.0001 4.00002C24.5774 4.00002 26.6667 6.08936 26.6667 8.66669ZM2.66675 19.4667L2.66675 27.2C2.66675 27.9468 2.66675 28.3201 2.81207 28.6053C2.9399 28.8562 3.14388 29.0602 3.39476 29.188C3.67998 29.3334 4.05334 29.3334 4.80008 29.3334H5.86675C6.61348 29.3334 6.98685 29.3334 7.27207 29.188C7.52295 29.0602 7.72693 28.8562 7.85476 28.6053C8.00008 28.3201 8.00008 27.9468 8.00008 27.2V19.4667C8.00008 18.72 8.00008 18.3466 7.85476 18.0614C7.72693 17.8105 7.52295 17.6065 7.27207 17.4787C6.98685 17.3334 6.61349 17.3334 5.86675 17.3334L4.80008 17.3334C4.05335 17.3334 3.67998 17.3334 3.39476 17.4787C3.14388 17.6065 2.9399 17.8105 2.81207 18.0614C2.66675 18.3466 2.66675 18.72 2.66675 19.4667Z"
         stroke="#5D005A"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
     </svg>
   );
@@ -63,8 +63,8 @@ export const ZapIcon = () => {
       <path
         d="M11.9998 23.3333H4.6665M8.6665 16H2.6665M11.9998 8.66667H5.33317M22.6665 4L13.8713 16.3133C13.482 16.8583 13.2873 17.1308 13.2958 17.358C13.3031 17.5558 13.3979 17.7402 13.5546 17.8611C13.7346 18 14.0695 18 14.7392 18H21.3332L19.9998 28L28.7951 15.6867C29.1844 15.1417 29.379 14.8692 29.3706 14.642C29.3633 14.4442 29.2684 14.2598 29.1117 14.1389C28.9317 14 28.5969 14 27.9271 14H21.3332L22.6665 4Z"
         stroke="#573A00"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
     </svg>
   );
@@ -82,8 +82,8 @@ export const LockIcon = () => {
       <path
         d="M22.6666 13.3333V10.6667C22.6666 6.98477 19.6818 4 15.9999 4C12.318 4 9.33325 6.98477 9.33325 10.6667V13.3333M15.9999 19.3333V22M11.7333 28H20.2666C22.5068 28 23.6269 28 24.4825 27.564C25.2352 27.1805 25.8471 26.5686 26.2306 25.816C26.6666 24.9603 26.6666 23.8402 26.6666 21.6V19.7333C26.6666 17.4931 26.6666 16.373 26.2306 15.5174C25.8471 14.7647 25.2352 14.1528 24.4825 13.7693C23.6269 13.3333 22.5068 13.3333 20.2666 13.3333H11.7333C9.49304 13.3333 8.37294 13.3333 7.51729 13.7693C6.76464 14.1528 6.15272 14.7647 5.76923 15.5174C5.33325 16.373 5.33325 17.4931 5.33325 19.7333V21.6C5.33325 23.8402 5.33325 24.9603 5.76923 25.816C6.15272 26.5686 6.76464 27.1805 7.51729 27.564C8.37294 28 9.49304 28 11.7333 28Z"
         stroke="#573A00"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
     </svg>
   );
@@ -101,8 +101,8 @@ export const FaceIcon = () => {
       <path
         d="M10.6665 18.6666C10.6665 18.6666 12.6665 21.3333 15.9998 21.3333C19.3332 21.3333 21.3332 18.6666 21.3332 18.6666M19.9998 12H20.0132M11.9998 12H12.0132M29.3332 16C29.3332 23.3638 23.3636 29.3333 15.9998 29.3333C8.63604 29.3333 2.6665 23.3638 2.6665 16C2.6665 8.63616 8.63604 2.66663 15.9998 2.66663C23.3636 2.66663 29.3332 8.63616 29.3332 16ZM20.6665 12C20.6665 12.3681 20.368 12.6666 19.9998 12.6666C19.6316 12.6666 19.3332 12.3681 19.3332 12C19.3332 11.6318 19.6316 11.3333 19.9998 11.3333C20.368 11.3333 20.6665 11.6318 20.6665 12ZM12.6665 12C12.6665 12.3681 12.368 12.6666 11.9998 12.6666C11.6316 12.6666 11.3332 12.3681 11.3332 12C11.3332 11.6318 11.6316 11.3333 11.9998 11.3333C12.368 11.3333 12.6665 11.6318 12.6665 12Z"
         stroke="#5D005A"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
     </svg>
   );
@@ -120,9 +120,9 @@ export const ChevronDownIcon = () => {
       <path
         d="M6 9L12 15L18 9"
         stroke="#5D005A"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
       />
     </svg>
   );
@@ -271,7 +271,7 @@ export const Ellipse3IconBig = () => {
           cy="66"
           r="64"
           fill="url(#paint1_linear_777_10195)"
-          fill-opacity="0.2"
+          fillOpacity="0.2"
         />
       </g>
       <defs>
@@ -282,9 +282,9 @@ export const Ellipse3IconBig = () => {
           width="155.35"
           height="155.35"
           filterUnits="userSpaceOnUse"
-          color-interpolation-filters="sRGB"
+          colorInterpolationFilters="sRGB"
         >
-          <feFlood flood-opacity="0" result="BackgroundImageFix" />
+          <feFlood floodOpacity="0" result="BackgroundImageFix" />
           <feColorMatrix
             in="SourceAlpha"
             type="matrix"
@@ -318,9 +318,9 @@ export const Ellipse3IconBig = () => {
           y2="9.83999"
           gradientUnits="userSpaceOnUse"
         >
-          <stop stop-color="#D443CE" />
-          <stop offset="0.590689" stop-color="#F8D1F7" />
-          <stop offset="1" stop-color="white" />
+          <stop stopColor="#D443CE" />
+          <stop offset="0.590689" stopColor="#F8D1F7" />
+          <stop offset="1" stopColor="white" />
         </linearGradient>
         <linearGradient
           id="paint1_linear_777_10195"
@@ -330,7 +330,7 @@ export const Ellipse3IconBig = () => {
           y2="70.16"
           gradientUnits="userSpaceOnUse"
         >
-          <stop stop-opacity="0" />
+          <stop stopOpacity="0" />
           <stop offset="1" />
         </linearGradient>
       </defs>
@@ -361,7 +361,7 @@ export const Ellipse04Icon = () => {
           r="151.126"
           transform="rotate(-16.0515 183.471 156.292)"
           fill="url(#paint1_linear_777_10166)"
-          fill-opacity="0.2"
+          fillOpacity="0.2"
         />
       </g>
       <defs>
@@ -372,9 +372,9 @@ export const Ellipse04Icon = () => {
           width="366.913"
           height="366.914"
           filterUnits="userSpaceOnUse"
-          color-interpolation-filters="sRGB"
+          colorInterpolationFilters="sRGB"
         >
-          <feFlood flood-opacity="0" result="BackgroundImageFix" />
+          <feFlood floodOpacity="0" result="BackgroundImageFix" />
           <feColorMatrix
             in="SourceAlpha"
             type="matrix"
@@ -408,9 +408,9 @@ export const Ellipse04Icon = () => {
           y2="23.6782"
           gradientUnits="userSpaceOnUse"
         >
-          <stop stop-color="#D443CE" />
-          <stop offset="0.590689" stop-color="#F8D1F7" />
-          <stop offset="1" stop-color="white" />
+          <stop stopColor="#D443CE" />
+          <stop offset="0.590689" stopColor="#F8D1F7" />
+          <stop offset="1" stopColor="white" />
         </linearGradient>
         <linearGradient
           id="paint1_linear_777_10166"
@@ -420,7 +420,7 @@ export const Ellipse04Icon = () => {
           y2="166.115"
           gradientUnits="userSpaceOnUse"
         >
-          <stop stop-opacity="0" />
+          <stop stopOpacity="0" />
           <stop offset="1" />
         </linearGradient>
       </defs>
@@ -451,7 +451,7 @@ export const Ellipse3IconSmall = () => {
           r="48"
           transform="rotate(-34.0738 57.6517 49.6517)"
           fill="url(#paint1_linear_695_14944)"
-          fill-opacity="0.2"
+          fillOpacity="0.2"
         />
       </g>
       <defs>
@@ -462,9 +462,9 @@ export const Ellipse3IconSmall = () => {
           width="115.027"
           height="115.026"
           filterUnits="userSpaceOnUse"
-          color-interpolation-filters="sRGB"
+          colorInterpolationFilters="sRGB"
         >
-          <feFlood flood-opacity="0" result="BackgroundImageFix" />
+          <feFlood floodOpacity="0" result="BackgroundImageFix" />
           <feColorMatrix
             in="SourceAlpha"
             type="matrix"
@@ -498,9 +498,9 @@ export const Ellipse3IconSmall = () => {
           y2="7.53169"
           gradientUnits="userSpaceOnUse"
         >
-          <stop stop-color="#D443CE" />
-          <stop offset="0.590689" stop-color="#F8D1F7" />
-          <stop offset="1" stop-color="white" />
+          <stop stopColor="#D443CE" />
+          <stop offset="0.590689" stopColor="#F8D1F7" />
+          <stop offset="1" stopColor="white" />
         </linearGradient>
         <linearGradient
           id="paint1_linear_695_14944"
@@ -510,7 +510,7 @@ export const Ellipse3IconSmall = () => {
           y2="52.7717"
           gradientUnits="userSpaceOnUse"
         >
-          <stop stop-opacity="0" />
+          <stop stopOpacity="0" />
           <stop offset="1" />
         </linearGradient>
       </defs>
@@ -541,7 +541,7 @@ export const Ellipse04IconSmall = () => {
           r="84.425"
           transform="rotate(-16.0515 103.023 87.8862)"
           fill="url(#paint1_linear_695_14943)"
-          fill-opacity="0.2"
+          fillOpacity="0.2"
         />
       </g>
       <defs>
@@ -552,9 +552,9 @@ export const Ellipse04IconSmall = () => {
           width="204.972"
           height="204.972"
           filterUnits="userSpaceOnUse"
-          color-interpolation-filters="sRGB"
+          colorInterpolationFilters="sRGB"
         >
-          <feFlood flood-opacity="0" result="BackgroundImageFix" />
+          <feFlood floodOpacity="0" result="BackgroundImageFix" />
           <feColorMatrix
             in="SourceAlpha"
             type="matrix"
@@ -588,9 +588,9 @@ export const Ellipse04IconSmall = () => {
           y2="13.8033"
           gradientUnits="userSpaceOnUse"
         >
-          <stop stop-color="#D443CE" />
-          <stop offset="0.590689" stop-color="#F8D1F7" />
-          <stop offset="1" stop-color="white" />
+          <stop stopColor="#D443CE" />
+          <stop offset="0.590689" stopColor="#F8D1F7" />
+          <stop offset="1" stopColor="white" />
         </linearGradient>
         <linearGradient
           id="paint1_linear_695_14943"
@@ -600,7 +600,7 @@ export const Ellipse04IconSmall = () => {
           y2="93.3738"
           gradientUnits="userSpaceOnUse"
         >
-          <stop stop-opacity="0" />
+          <stop stopOpacity="0" />
           <stop offset="1" />
         </linearGradient>
       </defs>
