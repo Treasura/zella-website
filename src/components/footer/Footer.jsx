@@ -35,17 +35,17 @@ const Footer = () => {
               </h6>
               <div className=" flex flex-col gap-[16px]">
                 <a
-                  href="mailto:support@zella.africa"
+                  href="mailto:help@zella.africa"
                   className=" hover:text-primary90 leading-[30px] text-[20px] font-normal text-mastBlue80"
                 >
-                  support@zella.africa
+                  help@zella.africa
                 </a>
-                <a
+                {/* <a
                   href="tel:+"
                   className=" hover:text-primary90 leading-[30px] text-[20px] font-normal text-mastBlue80"
                 >
                   +234 (0) 7058755361
-                </a>
+                </a> */}
               </div>
             </div>
             <div className={" flex xl:hidden  flex-col gap-[32px]"}>
