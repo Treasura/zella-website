@@ -6,17 +6,17 @@ import HowItWorks from "./modules/howItWorks/HowItWorks";
 import AboutUs from "./modules/aboutUs/AboutUs";
 import Faq from "./modules/faq/Faq";
 import Footer from "@/components/footer/Footer";
+import TawkToWidget from "@/components/tawkToWidget/TawkToWidget";
 
 export default function Home() {
   return (
     <>
-
-    <Banner/>
-    <Bridge/>
-    <HowItWorks/>
-    <AboutUs/>
-    <Faq/>
-
+      <Navbar />
+      <Banner />
+      <Bridge />
+      <HowItWorks />
+      <AboutUs />
+      <Faq />
     </>
   );
 }
