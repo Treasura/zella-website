@@ -5,7 +5,7 @@ import {
   GooglePlayIcon,
   InstagramIcon,
   Logo,
-  TwitterXIcon,
+  TwitterXIcon, 
 } from "@/assets";
 import React, { useState } from "react";
 import StoreButton from "../storeButton/StoreButton";

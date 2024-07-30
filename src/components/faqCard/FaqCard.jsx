@@ -22,7 +22,7 @@ const FaqCard = ({ question, answer }) => {
         } py-[21px] px-8  overflow-hidden 
       cursor-pointer transition-all duration-500 bg-white rounded-[12px] border-[#ECEDEF] border-[1px] `}
       >
-        <div className=" flex flex-row items-center justify-between ">
+        <div className="transition-all flex flex-row items-center justify-between ">
           <p className=" text-base sm:text-[20px] font-medium leading-6 sm:leading-[30px] text-header">
             {question}
           </p>
