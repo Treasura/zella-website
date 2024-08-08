@@ -8,7 +8,6 @@ import {
   TwitterXIcon, 
 } from "@/assets";
 import React, { useState } from "react";
-import StoreButton from "../storeButton/StoreButton";
 import Link from "next/link";
 
 const Footer = () => {
@@ -144,7 +143,44 @@ const Footer = () => {
             </div>
           </div>
           <div className=" flex flex-col gap-4">
-            <StoreButton
+          <div>
+                <a
+                  href="https://play.google.com/store/apps/details?id=com.zellaafrica.zella"
+                  target="_blank"
+                >
+                  <button className=" py-[10px] px-6 bg-primary90 rounded-[12px] flex items-center gap-[6px]">
+                    <GooglePlayIcon />
+                    <div className=" flex flex-col items-start">
+                      <p className=" text-xs sm:text-sm font-normal leading-[18px] sm:leading-[21px] text-white">
+                        GET IT ON
+                      </p>
+                      <p className=" text-sm sm:text-[18px] font-semibold leading-[21px] sm:leading-[21px] text-white">
+                        Google Play
+                      </p>
+                    </div>
+                  </button>
+                </a>
+              </div>
+              <div className="flex flex-col">
+                <button
+                  disabled={true}
+                  className=" py-[10px] px-6 bg-primary90 rounded-[12px] flex items-center gap-[6px]"
+                >
+                  <AppleIcon />
+                  <div className=" flex flex-col items-start">
+                    <p className=" text-xs sm:text-sm font-normal leading-[18px] sm:leading-[21px] text-white">
+                      Download on
+                    </p>
+                    <p className=" text-sm sm:text-[18px] font-semibold leading-[21px] sm:leading-[21px] text-white">
+                      App Store
+                    </p>
+                  </div>
+                </button>
+                <i className="font-normal text-right items-end text-[16px] text-primary90">
+                  Coming Soon!
+                </i>
+              </div>
+            {/* <StoreButton
               icon={<GooglePlayIcon />}
               heading={"GET IT ON"}
               storeName={"Google Play"}
@@ -153,7 +189,7 @@ const Footer = () => {
               icon={<AppleIcon />}
               heading={"Download on"}
               storeName={"App Store"}
-            />
+            /> */}
           </div>
         </div>
       </div>

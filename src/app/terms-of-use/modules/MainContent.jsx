@@ -25,7 +25,7 @@ const MainContent = ({ setActiveLink, activeLink }) => {
     return () => {
       window.removeEventListener("scroll", handleScroll);
     };
-  }, []);
+  }, [setActiveLink]);
   return (
     <div className="flex flex-col gap-[72px]">
       <section id="" className=" flex flex-col gap-6">
