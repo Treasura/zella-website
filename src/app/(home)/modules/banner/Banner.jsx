@@ -45,6 +45,7 @@ const Banner = () => {
                 </a>
               </div>
               <div className="flex flex-col">
+                <a href="http:/https://testflight.apple.com/join/p6uF5GSh" target="_blank" rel="noopener noreferrer">
                 <button
                   disabled={true}
                   className=" py-[10px] px-6 bg-primary90 rounded-[12px] flex items-center gap-[6px]"
@@ -58,10 +59,10 @@ const Banner = () => {
                       App Store
                     </p>
                   </div>
+                  
                 </button>
-                <i className="font-normal text-right items-end text-[16px] text-primary90">
-                  Coming Soon!
-                </i>
+                </a>
+               
               </div>
             </div>
           </div>

@@ -170,11 +170,13 @@ const Navbar = ({privacyLayout}) => {
           </div>
           <div className=" flex flex-row justify-center items-center gap-4 sm:gap-6">
             <StoreButton
+            link="https://play.google.com/store/apps/details?id=com.zellaafrica.zella"
               icon={<GooglePlayIcon />}
               heading={"GET IT ON"}
               storeName={"Google Play"}
             />
             <StoreButton
+            link="https://testflight.apple.com/join/p6uF5GSh"
               icon={<AppleIcon />}
               heading={"Download on"}
               storeName={"App Store"}
