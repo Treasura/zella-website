@@ -45,9 +45,9 @@ const Banner = () => {
                 </a>
               </div>
               <div className="flex flex-col">
-                <a href="http:/https://testflight.apple.com/join/p6uF5GSh" target="_blank" rel="noopener noreferrer">
+                <a href="https://testflight.apple.com/join/p6uF5GSh" target="_blank" rel="noopener noreferrer">
                 <button
-                  disabled={true}
+                  
                   className=" py-[10px] px-6 bg-primary90 rounded-[12px] flex items-center gap-[6px]"
                 >
                   <AppleIcon />

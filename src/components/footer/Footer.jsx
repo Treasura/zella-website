@@ -164,16 +164,16 @@ const Footer = () => {
               <div className="flex flex-col">
               <a href="https://testflight.apple.com/join/p6uF5GSh" target="_blank" rel="noopener noreferrer">
               <button
-                  disabled={true}
+  
                   className=" py-[10px] px-6 bg-primary90 rounded-[12px] flex items-center gap-[6px]"
                 >
                   <AppleIcon />
                   <div className=" flex flex-col items-start">
                     <p className=" text-xs sm:text-sm font-normal leading-[18px] sm:leading-[21px] text-white">
-                      Get on
+                      Download on
                     </p>
                     <p className=" text-sm sm:text-[18px] font-semibold leading-[21px] sm:leading-[21px] text-white">
-                     Testflight
+                      App Store
                     </p>
                   </div>
                 </button></a>
