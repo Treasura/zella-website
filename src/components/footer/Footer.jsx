@@ -170,10 +170,10 @@ const Footer = () => {
                   <AppleIcon />
                   <div className=" flex flex-col items-start">
                     <p className=" text-xs sm:text-sm font-normal leading-[18px] sm:leading-[21px] text-white">
-                      Download on
+                      Get on
                     </p>
                     <p className=" text-sm sm:text-[18px] font-semibold leading-[21px] sm:leading-[21px] text-white">
-                      App Store
+                     Testflight
                     </p>
                   </div>
                 </button></a>

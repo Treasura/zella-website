@@ -178,8 +178,8 @@ const Navbar = ({privacyLayout}) => {
             <StoreButton
             link="https://testflight.apple.com/join/p6uF5GSh"
               icon={<AppleIcon />}
-              heading={"Download on"}
-              storeName={"App Store"}
+              heading={"Get on"}
+              storeName={"Testflight"}
             />
           </div>
         </div>
