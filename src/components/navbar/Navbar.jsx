@@ -176,10 +176,10 @@ const Navbar = ({privacyLayout}) => {
               storeName={"Google Play"}
             />
             <StoreButton
-            link="https://testflight.apple.com/join/p6uF5GSh"
+            link="https://apps.apple.com/ng/app/zella-africa/id6714482942"
               icon={<AppleIcon />}
-              heading={"Get on"}
-              storeName={"Testflight"}
+              heading={"GET IT ON"}
+              storeName={"Apple Store"}
             />
           </div>
         </div>

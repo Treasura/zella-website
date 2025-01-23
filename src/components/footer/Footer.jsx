@@ -162,7 +162,7 @@ const Footer = () => {
                 </a>
               </div>
               <div className="flex flex-col">
-              <a href="https://testflight.apple.com/join/p6uF5GSh" target="_blank" rel="noopener noreferrer">
+              <a href="https://apps.apple.com/ng/app/zella-africa/id6714482942" target="_blank" rel="noopener noreferrer">
               <button
   
                   className=" py-[10px] px-6 bg-primary90 rounded-[12px] flex items-center gap-[6px]"
@@ -170,10 +170,10 @@ const Footer = () => {
                   <AppleIcon />
                   <div className=" flex flex-col items-start">
                     <p className=" text-xs sm:text-sm font-normal leading-[18px] sm:leading-[21px] text-white">
-                      Get on
+                      GET IT ON
                     </p>
                     <p className=" text-sm sm:text-[18px] font-semibold leading-[21px] sm:leading-[21px] text-white">
-                      Testflight
+                      Apple Store
                     </p>
                   </div>
                 </button></a>
