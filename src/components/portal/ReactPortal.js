@@ -21,6 +21,9 @@ function createWrapperAndAppendToBody(wrapperId) {
           systemCreated = true;
           element = createWrapperAndAppendToBody(wrapperId);
         }
+        // The portal target only exists in the DOM after mount, so syncing it
+        // into state here is intentional.
+        // eslint-disable-next-line react-hooks/set-state-in-effect
         setWrapperElement(element);
     
         return () => {
